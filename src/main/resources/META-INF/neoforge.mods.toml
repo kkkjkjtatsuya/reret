@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="juramapa"
+version="0.1.0"
+displayName="Floresta de Jura"
+
+[[mixins]]
+config="juramapa.mixins.json"

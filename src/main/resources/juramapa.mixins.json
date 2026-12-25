@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.jura.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BiomaMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
